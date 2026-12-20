@@ -222,3 +222,5 @@ __marimo__/
 /gazette/utils_dev
 
 .DS_Store
+requirements-py311.txt
+.DS_Store
